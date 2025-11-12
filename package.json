@@ -1,0 +1,8 @@
+{
+  "name": "dostt-certification",
+  "version": "1.0.0",
+  "dependencies": {
+    "node-fetch": "^2.6.7",
+    "@netlify/functions": "^1.4.0"
+  }
+}
