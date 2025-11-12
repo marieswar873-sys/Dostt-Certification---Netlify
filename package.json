@@ -1,4 +1,5 @@
 {
+  "type": "module",
   "name": "dostt-certification",
   "version": "1.0.0",
   "dependencies": {
